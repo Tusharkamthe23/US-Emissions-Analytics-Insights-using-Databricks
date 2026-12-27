@@ -1,0 +1,50 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.code-workspace
+*.suo
+*.user
+*.swp
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Databricks and Spark
+.databricks/
+spark-warehouse/
+metastore_db/
+derby.log
+*.dbc
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+~$*
+
+# Build and export output
+dist/
+build/
+output/
+exports/
